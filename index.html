@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="author" content="Prestige Motors"/>
+    <meta name="keywords" content="voitures, Mustang, Koenigsegg, BMW, Mercedes"/>
+    <meta name="description" content="Site de présentation de voitures de prestige"/>
+    <title>Prestige Motors - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="accueil">
+    <a id="haut"></a>
+    <div id="entete">
+        <h1>Prestige Motors</h1>
+        <p>Quatre marques. Quatre légendes.</p>
+    </div>
+
+    <ul id="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="mustang.html">Mustang</a></li>
+        <li><a href="koenigsegg.html">Koenigsegg</a></li>
+        <li><a href="bmw.html">BMW</a></li>
+        <li><a href="mercedes.html">Mercedes</a></li>
+        <li><a href="comparatif.html">Comparatif</a></li>
+    </ul>
+
+    <div id="couleurs">
+        Couleur de la page :
+        <input type="radio" name="couleur" value="#0b0b0b" checked/> Noir
+        <input type="radio" name="couleur" value="#0a1a3a"/> Bleu
+        <input type="radio" name="couleur" value="#0a2a14"/> Vert
+        <input type="radio" name="couleur" value="#3a0a0a"/> Rouge
+    </div>
+
+    <div class="contenu">
+        <h2>Bienvenue</h2>
+        <p class="intro">
+            Bienvenue sur <strong>Prestige Motors</strong>, un site dédié aux plus belles voitures du monde.
+            De la <em>muscle car</em> américaine à l'hypercar suédoise, en passant par les sportives allemandes,
+            découvrez l'histoire, la fiche technique et les modèles marquants de chaque marque.
+        </p>
+        <p>
+            Passez la souris sur les <mark>cartes</mark> ci-dessous pour les voir s'illuminer, puis cliquez
+            sur celle qui vous intéresse.
+        </p>
+
+        <h2>Nos quatre marques</h2>
+        <table class="cartes">
+            <tr>
+                <td>
+                    <img src="images/mustang.jpg" alt="Ford Mustang" class="photo-carte"/>
+                    <h3>Ford Mustang</h3>
+                    <p>Le muscle car américain, son V8 et sa légende.</p>
+                    <p><a href="mustang.html" title="Découvrir Ford Mustang">Découvrir</a></p>
+                </td>
+                <td>
+                    <img src="images/koenigsegg.jpg" alt="Koenigsegg Jesko" class="photo-carte"/>
+                    <h3>Koenigsegg</h3>
+                    <p>L'hypercar suédoise, rare et ultra rapide.</p>
+                    <p><a href="koenigsegg.html" title="Découvrir Koenigsegg">Découvrir</a></p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/bmw.jpg" alt="BMW M3" class="photo-carte"/>
+                    <h3>BMW</h3>
+                    <p>La sportive allemande qui donne le plaisir de conduire.</p>
+                    <p><a href="bmw.html" title="Découvrir BMW">Découvrir</a></p>
+                </td>
+                <td>
+                    <img src="images/mercedes.jpg" alt="Mercedes-AMG GT" class="photo-carte"/>
+                    <h3>Mercedes-Benz</h3>
+                    <p>Le luxe et la performance de l'étoile à trois branches.</p>
+                    <p><a href="mercedes.html" title="Découvrir Mercedes-Benz">Découvrir</a></p>
+                </td>
+            </tr>
+        </table>
+
+        <h2>Pourquoi ces quatre marques ?</h2>
+        <ul class="points">
+            <li>Une marque américaine : la Ford Mustang</li>
+            <li>Une marque suédoise : Koenigsegg</li>
+            <li>Deux marques allemandes : BMW et Mercedes-Benz</li>
+            <li>Quatre façons très différentes d'aimer l'automobile</li>
+        </ul>
+
+        <blockquote>Une voiture n'est pas seulement un moyen de transport : c'est une passion.</blockquote>
+
+        <p><a href="comparatif.html">Voir le tableau comparatif</a></p>
+    </div>
+
+    <p></p>
+    <div id="pied">
+        PRESTIGE MOTORS - Projet HTML5 / CSS -
+        <a href="mailto:contact@prestigemotors.com?subject=Question">Nous écrire</a>
+    </div>
+    <script src="couleur.js"></script>
+</body>
+</html>
